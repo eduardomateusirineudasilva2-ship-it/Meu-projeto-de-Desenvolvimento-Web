@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Layout */
+body {
+    display: flex;
+    height: 100vh;
+    font-family: Arial;
+    background: #111;
+    color: white;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;
+    background: #1a1a1a;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar button {
+    margin: 5px 0;
+    padding: 10px;
+    border: none;
+    background: #333;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar button:hover {
+    background: #00ff88;
+    color: black;
+}
+
+/* Main */
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Barra de pesquisa */
+.search-box {
+    display: flex;
+    margin-bottom: 20px;
+    background: #222;
+    border-radius: 30px;
+    padding: 5px;
+    width: 300px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    padding: 10px;
+}
+
+.search-box button {
+    border: none;
+    background: #00ff88;
+    border-radius: 50%;
+    width: 40px;
+    cursor: pointer;
+}
+
+/* Seções */
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}

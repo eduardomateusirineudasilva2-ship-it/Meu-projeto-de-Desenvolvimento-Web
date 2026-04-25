@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body background="graph-web-abstract-4k-hn.jpg">
+
+  
+    <aside class="sidebar">
+        <h2 style="color: blue;">Tim a melhor do Brasil</h2>
+        <button onclick="navigate('home')">🏠 Início</button>
+        <button onclick="navigate('sobre')">📄 Sobre</button>
+        <button onclick="navigate('contato')">📞 Contato</button>
+    </aside>
+
+   
+    <main class="main">
+
+      
+        <form class="search-box" onsubmit="searchGoogle(event)">
+            <input type="text" id="searchInput" placeholder="Pesquisar..." required>
+            <button type="submit">🔍</button>
+        </form>
+
+     
+        <section id="home" class="section active">
+            <h1 style="color: blue;">Tim</h1>
+            <p style="color: white;">Melhor telefonica!</p>
+        </section>
+
+        <section id="sobre" class="section">
+            <h1 style="color: blue;">Sobre</h1>
+            <p style="color: white;">Site para você que estar com dúvida</p>
+        </section>
+
+        <section id="contato" class="section">
+            <h1 style="color: blue;">Contato</h1>
+            <p style="color: white;">Email: timbrasil@gmail.com</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
